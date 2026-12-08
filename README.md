@@ -2,7 +2,7 @@
 
 서울 동작구 사당동 방문요양 전문기관 **성은노인복지센터**의 공개 안내 페이지입니다.
 
-- 사이트 주소: https://bighitman1106-cmd.github.io/seongeucare/
+- 사이트 주소: https://bighitman1106-cmd.github.io/seongeuncare/
 - 상담 전화: 02-3471-3350
 - 주소: 서울특별시 동작구 사당로29가길 46, 2층 302호 (사당동)
 - 장기요양기관번호: 31159000077
