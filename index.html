@@ -679,7 +679,7 @@
         <!-- Detailed Blog Posts -->
         <section>
           <nav class="nav-strip" aria-label="상세 안내 보기">
-            <button class="nav-pill active" data-filter="all">전체 안내 (4)</button>
+            <button class="nav-pill active" data-filter="all">전체 안내 (6)</button>
             <button class="nav-pill" data-filter="intro">보험·기관소개</button>
             <button class="nav-pill" data-filter="service">돌봄 내용</button>
             <button class="nav-pill" data-filter="cost">비용 안내</button>
@@ -687,11 +687,57 @@
           </nav>
 
           <div class="post-list" id="posts">
-            <article class="post-card open" data-category="intro">
+            <article class="post-card open" data-category="cost">
+              <div class="post-header" onclick="togglePost(this)">
+                <div class="post-meta">
+                  <span>2026.12.09 새 소식 · 제도 안내</span>
+                  <span class="toggle-hint">접기 ▲</span>
+                </div>
+                <h3 class="post-title">2027년 방문요양 월 한도액 확대! 1등급 최대 48회·2등급 45회 이용 가능</h3>
+                <p class="post-summary">보건복지부 장기요양위원회 의결 내용과 2027년 등급별 재가급여 월 한도액 변화를 정리했습니다.</p>
+              </div>
+              <div class="post-body">
+                <p>보건복지부 제5차 장기요양위원회 의결에 따라, 2027년부터 어르신이 댁에서 더 충분한 돌봄을 받으실 수 있도록 <strong>재가급여 월 이용 한도액</strong>이 인상됩니다.</p>
+                <ul>
+                  <li><strong>1등급:</strong> 2,512,900원 → <strong>2,891,400원</strong> (+378,500원 · 3시간 방문요양 월 최대 44회 → <strong>48회</strong>)</li>
+                  <li><strong>2등급:</strong> 2,331,200원 → <strong>2,682,300원</strong> (+351,100원 · 3시간 방문요양 월 최대 40회 → <strong>45회</strong>)</li>
+                  <li><strong>3~5등급·인지지원등급:</strong> 3등급 1,586,300원 / 4등급 1,462,000원 / 5등급 1,254,900원 / 인지지원 700,200원 (3.5~3.8% 인상)</li>
+                </ul>
+                <p style="font-size:13px; color:var(--text-muted);">※ 2027년 3시간(180분) 방문요양 수가는 59,190원(일반 15% 본인부담 약 8,879원)으로 의결되었으며, 실제 적용 시점은 공단 최종 고시에 따릅니다. 아래 비용 계산기는 현재 2026년 고시 수가(57,020원) 기준입니다.</p>
+                <div class="post-footer">
+                  <span style="font-size:12px; color:var(--text-muted);">보건복지부 제5차 장기요양위원회 의결 기준</span>
+                  <a href="tel:02-3471-3350" style="font-size:12.5px; font-weight:700; color:var(--primary);">📞 상담 02-3471-3350</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="post-card" data-category="service">
+              <div class="post-header" onclick="togglePost(this)">
+                <div class="post-meta">
+                  <span>2026.12.09 새 소식 · 겨울철 돌봄</span>
+                  <span class="toggle-hint">펼쳐보기 ▼</span>
+                </div>
+                <h3 class="post-title">동작구 겨울 한파 대책과 어르신 댁내 낙상·한랭질환 예방 안내</h3>
+                <p class="post-summary">동작구 동절기 지원 내용과 질병관리청이 안내한 겨울철 어르신 안전 수칙을 확인해 보세요.</p>
+              </div>
+              <div class="post-body">
+                <ul>
+                  <li><strong>댁내 낙상 예방:</strong> 거실 전선과 들뜬 매트를 정리하고, 욕실 물기는 바로 닦아 미끄럼 사고를 막아 주세요. 밤중 화장실 이동 경로에는 야간 조명을 켜 두시는 것이 좋습니다.</li>
+                  <li><strong>한랭질환·기저질환 주의:</strong> 지난겨울 한랭질환자의 57.4%가 65세 이상 어르신이었습니다. 실내 적정 온·습도를 유지하고, 외출 전 체감온도를 확인해 장갑·목도리·모자로 보온해 주세요.</li>
+                  <li><strong>동작구 동절기 지원:</strong> 만 65세 이상 통합돌봄 대상자 맞춤형 주거환경 개선(문턱 제거·미끄럼방지 타일 등), 저소득 거동불편 어르신 도시락·밑반찬 배달 확대 등이 12월~내년 2월 운영됩니다.</li>
+                </ul>
+                <div class="post-footer">
+                  <span style="font-size:12px; color:var(--text-muted);">동작구 한파 종합대책 · 질병관리청 수칙</span>
+                  <a href="tel:02-3471-3350" style="font-size:12.5px; font-weight:700; color:var(--primary);">📞 상담 02-3471-3350</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="post-card" data-category="intro">
               <div class="post-header" onclick="togglePost(this)">
                 <div class="post-meta">
                   <span>기관 신뢰도 · 배상책임보험</span>
-                  <span class="toggle-hint">접기 ▲</span>
+                  <span class="toggle-hint">펼쳐보기 ▼</span>
                 </div>
                 <h3 class="post-title">2010년부터 사당동 16년, 현대해상 배상책임보험 가입 증명서 확인</h3>
                 <p class="post-summary">2024년 건보공단 정기평가 B등급(우수) 결과와 현재 가입 중인 전문인배상책임보험 안내입니다.</p>
