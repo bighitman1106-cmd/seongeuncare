@@ -774,7 +774,7 @@
                   <li><strong>2등급:</strong> 2,331,200원 → <strong>2,682,300원</strong> (+351,100원 · 3시간 방문요양 월 최대 40회 → <strong>45회</strong>)</li>
                   <li><strong>3~5등급·인지지원등급:</strong> 3등급 1,586,300원 / 4등급 1,462,000원 / 5등급 1,254,900원 / 인지지원 700,200원 (3.5~3.8% 인상)</li>
                 </ul>
-                <p style="font-size:13px; color:var(--text-muted);">※ 2027년 3시간(180분) 방문요양 수가는 59,190원(일반 15% 본인부담 약 8,879원)으로 의결되었으며, 실제 적용 시점은 공단 최종 고시에 따릅니다. 아래 비용 계산기는 현재 2026년 고시 수가(57,020원) 기준입니다.</p>
+                <p style="font-size:13px; color:var(--text-muted);">※ 2027년 1월 1일 국민건강보험공단 공식 기준에 따라 3시간(180분) 방문요양 수가 59,190원(일반 15% 본인부담 약 8,879원)이 아래 비용 계산기에 반영되었습니다.</p>
                 <div class="post-footer">
                   <span style="font-size:12px; color:var(--text-muted);">보건복지부 제5차 장기요양위원회 의결 기준</span>
                   <a href="tel:02-3471-3350" style="font-size:12.5px; font-weight:700; color:var(--primary);">📞 상담 02-3471-3350</a>
@@ -859,19 +859,19 @@
                   <span>이용 비용 안내</span>
                   <span class="toggle-hint">펼쳐보기 ▼</span>
                 </div>
-                <h3 class="post-title">국가가 85~100% 지원! 방문요양 실제 본인부담금 (2026년 기준)</h3>
-                <p class="post-summary">일반 15% 기준 3시간(180분) 이용 시 약 8,553원, 기초생활수급자는 본인부담이 없습니다.</p>
+                <h3 class="post-title">국가가 85~100% 지원! 방문요양 실제 본인부담금 (2027년 기준)</h3>
+                <p class="post-summary">일반 15% 기준 3시간(180분) 이용 시 약 8,879원, 기초생활수급자는 본인부담이 없습니다.</p>
               </div>
               <div class="post-body">
-                <p>방문요양 수가는 국민건강보험공단 고시로 전국 모든 기관이 동일합니다. 2026년 <strong>1회 180분(3시간)</strong> 기준 총 수가는 <strong>57,020원</strong>입니다.</p>
+                <p>방문요양 수가는 국민건강보험공단 고시로 전국 모든 기관이 동일합니다. 2027년 1월 1일 기준 <strong>1회 180분(3시간)</strong> 총 수가는 <strong>59,190원</strong>입니다.</p>
                 <ul>
-                  <li><strong>일반 대상자 (15%):</strong> 1회 약 <strong>8,553원</strong></li>
-                  <li><strong>감경 대상자 (9%):</strong> 1회 약 <strong>5,132원</strong></li>
-                  <li><strong>감경 대상자 (6%):</strong> 1회 약 <strong>3,421원</strong></li>
+                  <li><strong>일반 대상자 (15%):</strong> 1회 약 <strong>8,879원</strong></li>
+                  <li><strong>감경 대상자 (9%):</strong> 1회 약 <strong>5,327원</strong></li>
+                  <li><strong>감경 대상자 (6%):</strong> 1회 약 <strong>3,551원</strong></li>
                   <li><strong>기초생활수급자 (0%):</strong> <strong>본인부담 없음</strong></li>
                 </ul>
                 <div class="post-footer">
-                  <span style="font-size:12px; color:var(--text-muted);">2026 공단 고시 기준</span>
+                  <span style="font-size:12px; color:var(--text-muted);">2027.1.1 공단 공식 기준</span>
                   <a href="tel:02-3471-3350" style="font-size:12.5px; font-weight:700; color:var(--primary);">📞 상담 02-3471-3350</a>
                 </div>
               </div>
@@ -926,9 +926,9 @@
           </div>
           <div class="calc-result">
             <div style="font-size:12.5px; font-weight:700; color:var(--primary);">월 예상 본인부담금 (4주 기준)</div>
-            <div class="calc-price" id="calc-total">약 171,060원</div>
-            <div style="font-size:12.5px; color:var(--text);" id="calc-detail">1회 약 8,553원 × 월 20회</div>
-            <p class="calc-note">※ 2026년 180분(57,020원) 고시 수가 기준 단순 추산이며, 실제 한도액·가산에 따라 달라질 수 있습니다.</p>
+            <div class="calc-price" id="calc-total">약 177,580원</div>
+            <div style="font-size:12.5px; color:var(--text);" id="calc-detail">1회 약 8,879원 × 월 20회</div>
+            <p class="calc-note">※ 2027년 1월 1일 기준 180분(59,190원) 공단 수가 단순 추산이며, 실제 한도액·가산에 따라 달라질 수 있습니다.</p>
           </div>
         </section>
 
@@ -1021,7 +1021,7 @@
 
     let currentRate = 0.15;
     let currentDays = 5;
-    const BASE_FEE = 57020;
+    const BASE_FEE = 59190;
 
     function updateCalc() {
       const perVisit = Math.round(BASE_FEE * currentRate);
