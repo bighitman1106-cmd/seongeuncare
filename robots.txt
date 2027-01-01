@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+User-agent: Yeti
+Allow: /
+Sitemap: https://bighitman1106-cmd.github.io/seongeuncare/sitemap.xml
